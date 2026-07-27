@@ -1,0 +1,319 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="upload.title">Ø±ÙØ¹ Ø¹Ù‚Ø§Ø± Ø¬Ø¯ÙŠØ¯ - Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/forms.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  <link rel="stylesheet" href="../assets/css/pages/upload.css">
+</head>
+<body class="upload-page">
+
+  <!-- ===== Top Bar ===== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <div class="topbar-item">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#C8A96E"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <span data-i18n="topbar.phone">Ù©Ù¦Ù¦Ù©Ù¢Ù Ù Ù Ù¡Ù¢Ù£Ù¤+</span>
+        </div>
+        <div class="topbar-item hide-mobile">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#C8A96E"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span data-i18n="topbar.email">info@edrak.sa</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-switcher" data-lang-switch="en">
+          <span class="lang-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+          <span class="lang-label" data-i18n-switch="topbar.lang.label">English</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">Ø¥</div>
+        <div class="logo-text">
+          <span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span>
+          <span class="logo-subtitle" data-i18n="app.tagline">Ø´Ø±ÙŠÙƒÙƒ Ø§Ù„Ù…ÙˆØ«ÙˆÙ‚</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="../index.html" class="nav-link" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+        <a href="properties.html" class="nav-link" data-i18n="nav.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</a>
+        <a href="lands.html" class="nav-link" data-i18n="nav.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</a>
+        <a href="projects.html" class="nav-link" data-i18n="nav.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm" onclick="location.href='login.html'" data-i18n="nav.login">ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„</button>
+        <button class="menu-toggle"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Upload Main ===== -->
+  <main class="upload-main">
+    <div class="upload-container">
+
+      <div class="upload-header">
+        <h1 data-i18n="upload.title">Ø±ÙØ¹ Ø¹Ù‚Ø§Ø± Ø¬Ø¯ÙŠØ¯</h1>
+        <p data-i18n="upload.subtitle">Ø£Ø¶Ù Ø¹Ù‚Ø§Ø±Ùƒ Ø§Ù„Ø¬Ø¯ÙŠØ¯ Ø¨Ø³Ù‡ÙˆÙ„Ø© Ø¹Ø¨Ø± Ù†Ù…ÙˆØ°Ø¬ Ø§Ù„Ø±ÙØ¹</p>
+      </div>
+
+      <!-- Progress Steps -->
+      <div class="upload-steps">
+        <div class="upload-step active" data-step="1">
+          <span class="upload-step-number">1</span>
+          <span class="upload-step-label" data-i18n="upload.basic_info">Ø§Ù„Ù…Ø¹Ù„ÙˆÙ…Ø§Øª Ø§Ù„Ø£Ø³Ø§Ø³ÙŠØ©</span>
+        </div>
+        <div class="upload-step" data-step="2">
+          <span class="upload-step-number">2</span>
+          <span class="upload-step-label" data-i18n="upload.media">Ø§Ù„ÙˆØ³Ø§Ø¦Ø·</span>
+        </div>
+        <div class="upload-step" data-step="3">
+          <span class="upload-step-number">3</span>
+          <span class="upload-step-label" data-i18n="upload.documents">Ø§Ù„Ù…Ø³ØªÙ†Ø¯Ø§Øª</span>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="upload-progress-bar-container">
+        <div class="upload-progress-label">
+          <span data-i18n="upload.progress">Ø§Ù„ØªÙ‚Ø¯Ù…</span>
+          <span id="uploadProgressText">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="uploadProgressFill" style="width:0%"></div>
+        </div>
+      </div>
+
+      <!-- Upload Form -->
+      <form id="uploadForm" novalidate>
+
+        <!-- Step 1: Basic Info -->
+        <div class="upload-step-content active" data-step="1">
+          <div class="upload-form-card">
+            <h2 data-i18n="upload.basic_info">Ø§Ù„Ù…Ø¹Ù„ÙˆÙ…Ø§Øª Ø§Ù„Ø£Ø³Ø§Ø³ÙŠØ©</h2>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="upload.title_field">Ø¹Ù†ÙˆØ§Ù† Ø§Ù„Ø¹Ù‚Ø§Ø±</label>
+              <input type="text" class="form-control" name="title" data-i18n="upload.title_placeholder" data-i18n-type="placeholder" placeholder="Ø¹Ù†ÙˆØ§Ù† Ø§Ù„Ø¹Ù‚Ø§Ø±" required>
+              <div class="form-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="upload.description">ÙˆØµÙ Ø§Ù„Ø¹Ù‚Ø§Ø±</label>
+              <textarea class="form-control" name="description" rows="4" data-i18n="upload.description_placeholder" data-i18n-type="placeholder" placeholder="ÙˆØµÙ Ø§Ù„Ø¹Ù‚Ø§Ø±" required></textarea>
+              <div class="form-error"></div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" data-i18n="upload.price">Ø§Ù„Ø³Ø¹Ø±</label>
+                <input type="number" class="form-control" name="price" data-i18n="upload.price_placeholder" data-i18n-type="placeholder" placeholder="Ù   Ø±ÙŠØ§Ù„" required>
+                <div class="form-error"></div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="upload.category">Ø§Ù„ÙØ¦Ø©</label>
+                <select class="form-control" name="category" required>
+                  <option value="" data-i18n="common.select">Ø§Ø®ØªØ±</option>
+                  <option value="villa" data-i18n="search.property_type.villa">ÙÙ„Ø©</option>
+                  <option value="apartment" data-i18n="search.property_type.apartment">Ø´Ù‚Ø©</option>
+                  <option value="duplex" data-i18n="search.property_type.duplex">Ø¯ÙˆØ¨Ù„ÙƒØ³</option>
+                  <option value="land" data-i18n="search.land">Ø£Ø±Ø¶</option>
+                </select>
+                <div class="form-error"></div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" data-i18n="upload.status">Ø§Ù„Ø­Ø§Ù„Ø©</label>
+                <select class="form-control" name="status" required>
+                  <option value="" data-i18n="common.select">Ø§Ø®ØªØ±</option>
+                  <option value="sale" data-i18n="property.sale">Ù„Ù„Ø¨ÙŠØ¹</option>
+                  <option value="rent" data-i18n="property.rent">Ù„Ù„Ø¥ÙŠØ¬Ø§Ø±</option>
+                </select>
+                <div class="form-error"></div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="search.city">Ø§Ù„Ù…Ø¯ÙŠÙ†Ø©</label>
+                <select class="form-control" name="city" required>
+                  <option value="" data-i18n="common.select">Ø§Ø®ØªØ±</option>
+                  <option value="riyadh" data-i18n="topbar.riyadh">Ø§Ù„Ø±ÙŠØ§Ø¶</option>
+                  <option value="jeddah" data-i18n="topbar.jeddah">Ø¬Ø¯Ø©</option>
+                  <option value="dammam" data-i18n="topbar.dammam">Ø§Ù„Ø¯Ù…Ø§Ù…</option>
+                  <option value="makkah" data-i18n="topbar.makkah">Ù…ÙƒØ© Ø§Ù„Ù…ÙƒØ±Ù…Ø©</option>
+                </select>
+                <div class="form-error"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="search.district">Ø§Ù„Ø­ÙŠ</label>
+              <input type="text" class="form-control" name="district" data-i18n="upload.district_placeholder" data-i18n-type="placeholder" placeholder="Ø§Ù„Ø­ÙŠ" required>
+              <div class="form-error"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Media -->
+        <div class="upload-step-content" data-step="2">
+          <div class="upload-form-card">
+            <h2 data-i18n="upload.images_title">ØµÙˆØ± Ø§Ù„Ø¹Ù‚Ø§Ø±</h2>
+
+            <div class="file-upload-area" id="imageUploadArea">
+              <div class="file-upload-icon">ðŸ“·</div>
+              <div class="file-upload-text">
+                <strong data-i18n="upload.dragdrop">Ø§Ø³Ø­Ø¨ ÙˆØ£ÙÙ„Øª Ø§Ù„Ù…Ù„ÙØ§Øª Ù‡Ù†Ø§</strong>
+                <span data-i18n="upload.or">Ø£Ùˆ</span>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" onclick="document.getElementById('imageInput').click()" data-i18n="upload.browse">ØªØµÙØ­ Ø§Ù„Ù…Ù„ÙØ§Øª</button>
+              <div class="file-upload-hint" data-i18n="upload.formats">Ø§Ù„ØµÙŠØº Ø§Ù„Ù…Ø¯Ø¹ÙˆÙ…Ø©: JPG, PNG, PDF, MP4</div>
+              <input type="file" id="imageInput" accept=".jpg,.jpeg,.png" multiple hidden>
+            </div>
+            <div class="file-preview-list" id="imagePreviewList"></div>
+          </div>
+
+          <div class="upload-form-card">
+            <h2 data-i18n="upload.videos_title">ÙÙŠØ¯ÙŠÙˆÙ‡Ø§Øª Ø§Ù„Ø¹Ù‚Ø§Ø±</h2>
+
+            <div class="file-upload-area" id="videoUploadArea">
+              <div class="file-upload-icon">ðŸŽ¬</div>
+              <div class="file-upload-text">
+                <strong data-i18n="upload.dragdrop">Ø§Ø³Ø­Ø¨ ÙˆØ£ÙÙ„Øª Ø§Ù„Ù…Ù„ÙØ§Øª Ù‡Ù†Ø§</strong>
+                <span data-i18n="upload.or">Ø£Ùˆ</span>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" onclick="document.getElementById('videoInput').click()" data-i18n="upload.browse">ØªØµÙØ­ Ø§Ù„Ù…Ù„ÙØ§Øª</button>
+              <div class="file-upload-hint" data-i18n="upload.formats">Ø§Ù„ØµÙŠØº Ø§Ù„Ù…Ø¯Ø¹ÙˆÙ…Ø©: JPG, PNG, PDF, MP4</div>
+              <input type="file" id="videoInput" accept=".mp4,.mov,.avi" multiple hidden>
+            </div>
+            <div class="file-preview-list" id="videoPreviewList"></div>
+          </div>
+        </div>
+
+        <!-- Step 3: Documents -->
+        <div class="upload-step-content" data-step="3">
+          <div class="upload-form-card">
+            <h2 data-i18n="upload.documents_title">Ø§Ù„Ù…Ø³ØªÙ†Ø¯Ø§Øª</h2>
+
+            <div class="file-upload-area" id="docUploadArea">
+              <div class="file-upload-icon">ðŸ“„</div>
+              <div class="file-upload-text">
+                <strong data-i18n="upload.dragdrop">Ø§Ø³Ø­Ø¨ ÙˆØ£ÙÙ„Øª Ø§Ù„Ù…Ù„ÙØ§Øª Ù‡Ù†Ø§</strong>
+                <span data-i18n="upload.or">Ø£Ùˆ</span>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" onclick="document.getElementById('docInput').click()" data-i18n="upload.browse">ØªØµÙØ­ Ø§Ù„Ù…Ù„ÙØ§Øª</button>
+              <div class="file-upload-hint" data-i18n="upload.formats">Ø§Ù„ØµÙŠØº Ø§Ù„Ù…Ø¯Ø¹ÙˆÙ…Ø©: JPG, PNG, PDF, MP4</div>
+              <input type="file" id="docInput" accept=".pdf,.doc,.docx" multiple hidden>
+            </div>
+            <div class="file-preview-list" id="docPreviewList"></div>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="upload-actions">
+          <button type="button" class="btn btn-ghost" id="prevStepBtn" style="visibility:hidden" data-i18n="common.prev">Ø§Ù„Ø³Ø§Ø¨Ù‚</button>
+          <div style="display:flex;gap:var(--spacing-md)">
+            <button type="button" class="btn btn-outline" id="saveDraftBtn" data-i18n="upload.save_draft">Ø­ÙØ¸ ÙƒÙ…Ø³ÙˆØ¯Ø©</button>
+            <button type="button" class="btn btn-primary" id="nextStepBtn" data-i18n="common.next">Ø§Ù„ØªØ§Ù„ÙŠ</button>
+            <button type="submit" class="btn btn-primary" id="submitBtn" style="display:none" data-i18n="upload.submit">Ù†Ø´Ø± Ø§Ù„Ø¹Ù‚Ø§Ø±</button>
+          </div>
+        </div>
+
+      </form>
+
+      <!-- Preview Button -->
+      <div style="text-align:center;margin-top:var(--spacing-lg)">
+        <button type="button" class="btn btn-secondary" id="previewBtn" data-i18n="upload.preview">Ù…Ø¹Ø§ÙŠÙ†Ø©</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Preview Modal ===== -->
+  <div class="modal-backdrop" id="previewBackdrop"></div>
+  <div class="modal" id="previewModal" style="max-width:600px">
+    <div class="modal-header">
+      <h3 class="modal-title" data-i18n="upload.preview">Ù…Ø¹Ø§ÙŠÙ†Ø©</h3>
+      <button class="modal-close" id="previewClose">&times;</button>
+    </div>
+    <div class="modal-body preview-body" id="previewBody">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <div class="logo-icon">Ø¥</div>
+            <div class="logo-text">
+              <span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span>
+            </div>
+          </a>
+          <p class="footer-description" data-i18n="footer.description">Ù…Ù†ØµØ© Ø¹Ù‚Ø§Ø±ÙŠØ© Ø±Ø§Ø¦Ø¯Ø© ØªÙ‚Ø¯Ù… Ø­Ù„ÙˆÙ„Ø§Ù‹ Ù…Ø¨ØªÙƒØ±Ø© ÙÙŠ Ù…Ø¬Ø§Ù„ Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª ÙˆØ§Ù„Ø£Ø±Ø§Ø¶ÙŠ ÙˆØ§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹.</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.quick_links">Ø±ÙˆØ§Ø¨Ø· Ø³Ø±ÙŠØ¹Ø©</h4>
+          <div class="footer-links">
+            <a href="../index.html" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+            <a href="properties.html" data-i18n="nav.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</a>
+            <a href="lands.html" data-i18n="nav.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</a>
+            <a href="projects.html" data-i18n="nav.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.support">Ø§Ù„Ø¯Ø¹Ù…</h4>
+          <div class="footer-links">
+            <a href="contact.html" data-i18n="nav.contact">ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§</a>
+            <a href="faq.html" data-i18n="footer.faq">Ø§Ù„Ø£Ø³Ø¦Ù„Ø© Ø§Ù„Ø´Ø§Ø¦Ø¹Ø©</a>
+            <a href="terms.html" data-i18n="footer.terms">Ø§Ù„Ø´Ø±ÙˆØ· ÙˆØ§Ù„Ø£Ø­ÙƒØ§Ù…</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.follow_us">ØªØ§Ø¨Ø¹Ù†Ø§</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-item"><svg viewBox="0 0 24 24" width="18" height="18" fill="#C8A96E"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg><span data-i18n="topbar.email">info@edrak.sa</span></div>
+            <div class="footer-contact-item"><svg viewBox="0 0 24 24" width="18" height="18" fill="#C8A96E"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span data-i18n="topbar.phone">Ù©Ù¦Ù¦Ù©Ù¢Ù Ù Ù Ù¡Ù¢Ù£Ù¤+</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ© - Ø¬Ù…ÙŠØ¹ Ø§Ù„Ø­Ù‚ÙˆÙ‚ Ù…Ø­ÙÙˆØ¸Ø© 2025</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="../assets/data/ar.js"></script>
+  <script src="../assets/data/en.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script src="../assets/js/helpers.js"></script>
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/language.js"></script>
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/favorites.js"></script>
+  <script src="../assets/js/compare.js"></script>
+  <script src="../assets/js/components/toast.js"></script>
+  <script src="../assets/js/components/modal.js"></script>
+  <script src="../assets/js/pages/upload.js"></script>
+</body>
+</html>
+
+

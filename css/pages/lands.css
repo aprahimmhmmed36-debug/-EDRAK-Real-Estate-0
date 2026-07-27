@@ -1,0 +1,112 @@
+/* ===== Lands Page Styles ===== */
+
+.lands-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--spacing-xl);
+  padding: var(--spacing-2xl) 0;
+}
+
+.lands-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.lands-grid.list-view {
+  grid-template-columns: 1fr;
+}
+
+.lands-grid.list-view .land-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+}
+
+.lands-grid.list-view .land-card .card-image {
+  aspect-ratio: auto;
+  height: 100%;
+  min-height: 200px;
+}
+
+.sidebar-section {
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.sidebar-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.filter-title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.filter-check {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.filter-check input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary);
+}
+
+.price-range {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.price-range input {
+  width: 50%;
+  padding: 0.5rem;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+}
+
+.area-range {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.area-range input {
+  width: 50%;
+  padding: 0.5rem;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+}
+
+@media (max-width: 1024px) {
+  .lands-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .lands-layout .sidebar {
+    position: static;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .lands-grid.list-view .land-card {
+    grid-template-columns: 1fr;
+  }
+}

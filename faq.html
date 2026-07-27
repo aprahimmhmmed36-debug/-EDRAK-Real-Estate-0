@@ -1,0 +1,249 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="faq.title">Ø§Ù„Ø£Ø³Ø¦Ù„Ø© Ø§Ù„Ø´Ø§Ø¦Ø¹Ø© - Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/forms.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <div class="loading-page" id="loadingOverlay">
+    <div style="text-align:center">
+      <div class="loading-spinner"></div>
+      <p class="loading-text" data-i18n="common.loading">Ø¬Ø§Ø±Ù Ø§Ù„ØªØ­Ù…ÙŠÙ„...</p>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <div class="city-selector">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#C8A96E"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <span data-i18n="topbar.city">Ø§Ø®ØªØ± Ø§Ù„Ù…Ø¯ÙŠÙ†Ø©</span>
+        </div>
+        <div class="topbar-item hide-mobile">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#C8A96E"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <span data-i18n="topbar.phone">Ù©Ù¦Ù¦Ù©Ù¢Ù Ù Ù Ù¡Ù¢Ù£Ù¤+</span>
+        </div>
+        <div class="topbar-item hide-mobile">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#C8A96E"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span data-i18n="topbar.email">info@edrak.sa</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-switcher" data-lang-switch="en">
+          <span class="lang-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+          <span class="lang-label" data-i18n-switch="topbar.lang.label">English</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">Ø¥</div>
+        <div class="logo-text">
+          <span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span>
+          <span class="logo-subtitle" data-i18n="app.tagline">Ø´Ø±ÙŠÙƒÙƒ Ø§Ù„Ù…ÙˆØ«ÙˆÙ‚ ÙÙŠ Ø§Ù„Ø§Ø³ØªØ«Ù…Ø§Ø± Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠ</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="../index.html" class="nav-link" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+        <a href="properties.html" class="nav-link" data-i18n="nav.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</a>
+        <a href="lands.html" class="nav-link" data-i18n="nav.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</a>
+        <a href="projects.html" class="nav-link" data-i18n="nav.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</a>
+        <a href="map.html" class="nav-link" data-i18n="nav.map">Ø§Ù„Ø®Ø±ÙŠØ·Ø©</a>
+        <a href="partners.html" class="nav-link" data-i18n="nav.partners">Ø§Ù„Ø´Ø±ÙƒØ§Ø¡</a>
+        <a href="financing.html" class="nav-link" data-i18n="nav.financing">Ø§Ù„ØªÙ…ÙˆÙŠÙ„</a>
+        <a href="ai-center.html" class="nav-link" data-i18n="nav.ai">Ø§Ù„Ø°ÙƒØ§Ø¡ Ø§Ù„Ø§ØµØ·Ù†Ø§Ø¹ÙŠ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="favorites.html" class="btn-icon hide-mobile" data-i18n-title="nav.favorites">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge">0</span>
+        </a>
+        <a href="compare.html" class="btn-icon hide-mobile" data-i18n-title="nav.compare">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M8 3H3v5M12 20V7M3 21l9-9 9 9"/></svg>
+        </a>
+        <button class="btn btn-primary btn-sm" onclick="location.href='login.html'" data-i18n="nav.login">ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„</button>
+        <button class="menu-toggle" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav">
+    <div class="mobile-nav-header">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">Ø¥</div>
+        <div class="logo-text">
+          <span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span>
+        </div>
+      </a>
+      <button class="mobile-nav-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+      </button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-nav-link" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+      <a href="properties.html" class="mobile-nav-link" data-i18n="nav.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</a>
+      <a href="lands.html" class="mobile-nav-link" data-i18n="nav.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</a>
+      <a href="projects.html" class="mobile-nav-link" data-i18n="nav.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</a>
+      <a href="map.html" class="mobile-nav-link" data-i18n="nav.map">Ø§Ù„Ø®Ø±ÙŠØ·Ø©</a>
+      <a href="partners.html" class="mobile-nav-link" data-i18n="nav.partners">Ø§Ù„Ø´Ø±ÙƒØ§Ø¡</a>
+      <a href="financing.html" class="mobile-nav-link" data-i18n="nav.financing">Ø§Ù„ØªÙ…ÙˆÙŠÙ„</a>
+      <a href="ai-center.html" class="mobile-nav-link" data-i18n="nav.ai">Ù…Ø±ÙƒØ² Ø§Ù„Ø°ÙƒØ§Ø¡ Ø§Ù„Ø§ØµØ·Ù†Ø§Ø¹ÙŠ</a>
+      <a href="contact.html" class="mobile-nav-link" data-i18n="nav.contact">ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§</a>
+    </div>
+    <div class="mobile-nav-actions">
+      <button class="btn btn-primary btn-block" onclick="location.href='login.html'" data-i18n="nav.login">ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„</button>
+      <button class="btn btn-outline btn-block" onclick="location.href='register.html'" data-i18n="nav.register">Ø¥Ù†Ø´Ø§Ø¡ Ø­Ø³Ø§Ø¨</button>
+    </div>
+  </div>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="faq.title">Ø§Ù„Ø£Ø³Ø¦Ù„Ø© Ø§Ù„Ø´Ø§Ø¦Ø¹Ø©</h1>
+      <p data-i18n="faq.subtitle">Ø¥Ø¬Ø§Ø¨Ø§Øª Ù„Ø£ÙƒØ«Ø± Ø§Ù„Ø£Ø³Ø¦Ù„Ø© Ø´ÙŠÙˆØ¹Ø§Ù‹ Ø­ÙˆÙ„ Ø®Ø¯Ù…Ø§ØªÙ†Ø§</p>
+      <div class="breadcrumb">
+        <a href="../index.html" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+        <span class="breadcrumb-sep">â€º</span>
+        <span data-i18n="faq.title">Ø§Ù„Ø£Ø³Ø¦Ù„Ø© Ø§Ù„Ø´Ø§Ø¦Ø¹Ø©</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="faq-search" data-animate="fadeInUp">
+        <div class="faq-search-box">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="opacity:0.5"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          <input type="text" id="faqSearchInput" class="form-control" data-i18n="common.search" data-i18n-type="placeholder" placeholder="Ø¨Ø­Ø«">
+        </div>
+      </div>
+
+      <div class="faq-tabs" data-animate="fadeInUp">
+        <button class="faq-tab active" data-category="all" data-i18n="search.all">Ø§Ù„ÙƒÙ„</button>
+        <button class="faq-tab" data-category="general" data-i18n="faq.general">Ø£Ø³Ø¦Ù„Ø© Ø¹Ø§Ù…Ø©</button>
+        <button class="faq-tab" data-category="buying" data-i18n="faq.buying">Ø§Ù„Ø´Ø±Ø§Ø¡</button>
+        <button class="faq-tab" data-category="selling" data-i18n="faq.selling">Ø§Ù„Ø¨ÙŠØ¹</button>
+        <button class="faq-tab" data-category="financing" data-i18n="faq.financing">Ø§Ù„ØªÙ…ÙˆÙŠÙ„</button>
+      </div>
+
+      <div class="faq-list" id="faqList" data-animate="fadeInUp">
+      </div>
+
+      <div class="empty-state" id="faqEmpty" style="display:none">
+        <div class="empty-state-icon"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--color-text-muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+        <h3 data-i18n="search.noresults">Ù„Ø§ ØªÙˆØ¬Ø¯ Ù†ØªØ§Ø¦Ø¬</h3>
+        <p data-i18n="faq.empty_state">Ø­Ø§ÙˆÙ„ Ø§Ù„Ø¨Ø­Ø« Ø¨ÙƒÙ„Ù…Ø§Øª Ù…Ø®ØªÙ„ÙØ©</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <div class="logo-icon">Ø¥</div>
+            <div class="logo-text">
+              <span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span>
+            </div>
+          </a>
+          <p class="footer-description" data-i18n="footer.description">Ù…Ù†ØµØ© Ø¹Ù‚Ø§Ø±ÙŠØ© Ø±Ø§Ø¦Ø¯Ø© ØªÙ‚Ø¯Ù… Ø­Ù„ÙˆÙ„Ø§Ù‹ Ù…Ø¨ØªÙƒØ±Ø© ÙÙŠ Ù…Ø¬Ø§Ù„ Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª ÙˆØ§Ù„Ø£Ø±Ø§Ø¶ÙŠ ÙˆØ§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹ØŒ Ù…Ø¯Ø¹ÙˆÙ…Ø© Ø¨Ø£Ø­Ø¯Ø« ØªÙ‚Ù†ÙŠØ§Øª Ø§Ù„Ø°ÙƒØ§Ø¡ Ø§Ù„Ø§ØµØ·Ù†Ø§Ø¹ÙŠ.</p>
+          <div class="footer-social">
+            <a href="#" title="X"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#" title="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+            <a href="#" title="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.quick_links">Ø±ÙˆØ§Ø¨Ø· Ø³Ø±ÙŠØ¹Ø©</h4>
+          <div class="footer-links">
+            <a href="../index.html" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+            <a href="properties.html" data-i18n="nav.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</a>
+            <a href="lands.html" data-i18n="nav.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</a>
+            <a href="projects.html" data-i18n="nav.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</a>
+            <a href="map.html" data-i18n="nav.map">Ø§Ù„Ø®Ø±ÙŠØ·Ø© Ø§Ù„ØªÙØ§Ø¹Ù„ÙŠØ©</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.services">Ø®Ø¯Ù…Ø§ØªÙ†Ø§</h4>
+          <div class="footer-links">
+            <a href="financing.html" data-i18n="nav.financing">Ø§Ù„ØªÙ…ÙˆÙŠÙ„ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠ</a>
+            <a href="ai-center.html" data-i18n="nav.ai">Ù…Ø±ÙƒØ² Ø§Ù„Ø°ÙƒØ§Ø¡ Ø§Ù„Ø§ØµØ·Ù†Ø§Ø¹ÙŠ</a>
+            <a href="partners.html" data-i18n="nav.partners">Ø§Ù„Ø´Ø±ÙƒØ§Ø¡</a>
+            <a href="upload.html" data-i18n="nav.upload">Ø±ÙØ¹ Ø¹Ù‚Ø§Ø±</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.support">Ø§Ù„Ø¯Ø¹Ù…</h4>
+          <div class="footer-links">
+            <a href="contact.html" data-i18n="nav.contact">ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§</a>
+            <a href="faq.html" data-i18n="footer.faq">Ø§Ù„Ø£Ø³Ø¦Ù„Ø© Ø§Ù„Ø´Ø§Ø¦Ø¹Ø©</a>
+            <a href="terms.html" data-i18n="footer.terms">Ø§Ù„Ø´Ø±ÙˆØ· ÙˆØ§Ù„Ø£Ø­ÙƒØ§Ù…</a>
+            <a href="privacy.html" data-i18n="footer.privacy">Ø³ÙŠØ§Ø³Ø© Ø§Ù„Ø®ØµÙˆØµÙŠØ©</a>
+            <a href="about.html" data-i18n="about.title">Ø¹Ù† Ø¥Ø¯Ø±Ø§Ùƒ</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.follow_us">ØªØ§Ø¨Ø¹Ù†Ø§</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="#C8A96E"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span data-i18n="topbar.email">info@edrak.sa</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="#C8A96E"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <span data-i18n="topbar.phone">Ù©Ù¦Ù¦Ù©Ù¢Ù Ù Ù Ù¡Ù¢Ù£Ù¤+</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="#C8A96E"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span data-i18n="contact.address_value">Ø´Ø§Ø±Ø¹ Ø§Ù„Ù…Ù„Ùƒ Ø¹Ø¨Ø¯Ø§Ù„Ø¹Ø²ÙŠØ²ØŒ Ø­ÙŠ Ø§Ù„Ù…Ø±ÙˆØ¬ØŒ Ø§Ù„Ø±ÙŠØ§Ø¶</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ© - Ø¬Ù…ÙŠØ¹ Ø§Ù„Ø­Ù‚ÙˆÙ‚ Ù…Ø­ÙÙˆØ¸Ø© 2025</span>
+        <div class="footer-bottom-links">
+          <a href="terms.html" data-i18n="footer.terms">Ø§Ù„Ø´Ø±ÙˆØ· ÙˆØ§Ù„Ø£Ø­ÙƒØ§Ù…</a>
+          <a href="privacy.html" data-i18n="footer.privacy">Ø³ÙŠØ§Ø³Ø© Ø§Ù„Ø®ØµÙˆØµÙŠØ©</a>
+          <a href="faq.html" data-i18n="footer.faq">Ø§Ù„Ø£Ø³Ø¦Ù„Ø© Ø§Ù„Ø´Ø§Ø¦Ø¹Ø©</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="../assets/data/ar.js"></script>
+  <script src="../assets/data/en.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script src="../assets/js/helpers.js"></script>
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/language.js"></script>
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/favorites.js"></script>
+  <script src="../assets/js/compare.js"></script>
+  <script src="../assets/js/components/toast.js"></script>
+  <script src="../assets/js/components/modal.js"></script>
+  <script src="../assets/js/pages/faq.js"></script>
+</body>
+</html>
+
+

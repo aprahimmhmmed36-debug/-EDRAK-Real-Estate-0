@@ -1,0 +1,255 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="map.title">Ø§Ù„Ø®Ø±ÙŠØ·Ø© Ø§Ù„ØªÙØ§Ø¹Ù„ÙŠØ© - Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/forms.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  <link rel="stylesheet" href="../assets/css/pages/map.css">
+</head>
+<body>
+
+  <!-- ===== Loading Overlay ===== -->
+  <div class="loading-page" id="loadingOverlay">
+    <div style="text-align:center">
+      <div class="loading-spinner"></div>
+      <p class="loading-text" data-i18n="common.loading">Ø¬Ø§Ø±Ù Ø§Ù„ØªØ­Ù…ÙŠÙ„...</p>
+    </div>
+  </div>
+
+  <!-- ===== Top Bar ===== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <div class="topbar-item">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#C8A96E"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <span data-i18n="topbar.city">Ø§Ø®ØªØ± Ø§Ù„Ù…Ø¯ÙŠÙ†Ø©</span>
+        </div>
+        <div class="topbar-item hide-mobile">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#C8A96E"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <span data-i18n="topbar.phone">Ù©Ù¦Ù¦Ù©Ù¢Ù Ù Ù Ù¡Ù¢Ù£Ù¤+</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-switcher" data-lang-switch="en">
+          <span class="lang-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+          <span class="lang-label" data-i18n-switch="topbar.lang.label">English</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">Ø¥</div>
+        <div class="logo-text">
+          <span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span>
+          <span class="logo-subtitle" data-i18n="app.tagline">Ø´Ø±ÙŠÙƒÙƒ Ø§Ù„Ù…ÙˆØ«ÙˆÙ‚</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="../index.html" class="nav-link" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+        <a href="properties.html" class="nav-link" data-i18n="nav.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</a>
+        <a href="lands.html" class="nav-link" data-i18n="nav.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</a>
+        <a href="projects.html" class="nav-link" data-i18n="nav.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</a>
+        <a href="map.html" class="nav-link active" data-i18n="nav.map">Ø§Ù„Ø®Ø±ÙŠØ·Ø©</a>
+        <a href="partners.html" class="nav-link" data-i18n="nav.partners">Ø§Ù„Ø´Ø±ÙƒØ§Ø¡</a>
+        <a href="financing.html" class="nav-link" data-i18n="nav.financing">Ø§Ù„ØªÙ…ÙˆÙŠÙ„</a>
+        <a href="ai-center.html" class="nav-link" data-i18n="nav.ai">Ø§Ù„Ø°ÙƒØ§Ø¡ Ø§Ù„Ø§ØµØ·Ù†Ø§Ø¹ÙŠ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm" onclick="location.href='login.html'" data-i18n="nav.login">ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„</button>
+        <button class="menu-toggle"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Page Header ===== -->
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="map.title">Ø§Ù„Ø®Ø±ÙŠØ·Ø© Ø§Ù„ØªÙØ§Ø¹Ù„ÙŠØ©</h1>
+      <p data-i18n="map.subtitle">Ø§Ø³ØªØ¹Ø±Ø¶ Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª ÙˆØ§Ù„Ø£Ø±Ø§Ø¶ÙŠ Ø¹Ù„Ù‰ Ø§Ù„Ø®Ø±ÙŠØ·Ø©</p>
+      <div class="breadcrumb">
+        <a href="../index.html" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+        <span class="breadcrumb-sep">â€º</span>
+        <span data-i18n="map.title">Ø§Ù„Ø®Ø±ÙŠØ·Ø© Ø§Ù„ØªÙØ§Ø¹Ù„ÙŠØ©</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Map Content ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="map-layout">
+
+        <!-- Sidebar Filters -->
+        <aside class="map-sidebar">
+          <h3 class="map-sidebar-title" data-i18n="map.filter">ØªØµÙÙŠØ© Ø§Ù„Ø®Ø±ÙŠØ·Ø©</h3>
+
+          <div class="map-filter-group">
+            <label class="map-filter-label" data-i18n="map.filters.city">Ø§Ù„Ù…Ø¯ÙŠÙ†Ø©</label>
+            <select class="form-control" id="mapFilterCity">
+              <option value="" data-i18n="search.all">Ø§Ù„ÙƒÙ„</option>
+              <option value="riyadh" data-i18n="topbar.riyadh">Ø§Ù„Ø±ÙŠØ§Ø¶</option>
+              <option value="jeddah" data-i18n="topbar.jeddah">Ø¬Ø¯Ø©</option>
+              <option value="dammam" data-i18n="topbar.dammam">Ø§Ù„Ø¯Ù…Ø§Ù…</option>
+              <option value="makkah" data-i18n="topbar.makkah">Ù…ÙƒØ© Ø§Ù„Ù…ÙƒØ±Ù…Ø©</option>
+            </select>
+          </div>
+
+          <div class="map-filter-group">
+            <label class="map-filter-label" data-i18n="map.filters.district">Ø§Ù„Ø­ÙŠ</label>
+            <select class="form-control" id="mapFilterDistrict">
+              <option value="" data-i18n="search.all">Ø§Ù„ÙƒÙ„</option>
+            </select>
+          </div>
+
+          <div class="map-filter-group">
+            <label class="map-filter-label" data-i18n="map.filters.type">Ø§Ù„Ù†ÙˆØ¹</label>
+            <select class="form-control" id="mapFilterType">
+              <option value="" data-i18n="search.all">Ø§Ù„ÙƒÙ„</option>
+              <option value="sale" data-i18n="property.sale">Ù„Ù„Ø¨ÙŠØ¹</option>
+              <option value="rent" data-i18n="property.rent">Ù„Ù„Ø¥ÙŠØ¬Ø§Ø±</option>
+            </select>
+          </div>
+
+          <div class="map-filter-group">
+            <button class="btn btn-primary btn-block" onclick="resetMapFilters()" data-i18n="properties.reset">Ø¥Ø¹Ø§Ø¯Ø© ØªØ¹ÙŠÙŠÙ†</button>
+          </div>
+
+          <!-- Legend -->
+          <div class="map-filter-group">
+            <label class="map-filter-label" data-i18n="map.legend">Ø§Ù„Ø¯Ù„ÙŠÙ„</label>
+            <div style="display:flex;flex-direction:column;gap:var(--spacing-sm)">
+              <div class="legend-item">
+                <span class="legend-dot sale"></span>
+                <span data-i18n="property.sale">Ù„Ù„Ø¨ÙŠØ¹</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot rent"></span>
+                <span data-i18n="property.rent">Ù„Ù„Ø¥ÙŠØ¬Ø§Ø±</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Map Area -->
+        <div>
+          <div class="map-container">
+            <div class="map-canvas" id="mapCanvas">
+              <div class="map-grid-overlay"></div>
+              <!-- Map pins rendered by JS -->
+            </div>
+
+            <div class="map-legend">
+              <div class="legend-item">
+                <span class="legend-dot sale"></span>
+                <span data-i18n="property.sale">Ù„Ù„Ø¨ÙŠØ¹</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot rent"></span>
+                <span data-i18n="property.rent">Ù„Ù„Ø¥ÙŠØ¬Ø§Ø±</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Preview Panel -->
+          <div class="map-preview-panel" id="mapPreviewPanel">
+            <div class="map-preview-header">
+              <h4 class="map-preview-title" data-i18n="map.preview.title">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª ÙÙŠ Ù‡Ø°Ù‡ Ø§Ù„Ù…Ù†Ø·Ù‚Ø©</h4>
+              <span class="map-preview-count" id="previewCount">0</span>
+            </div>
+            <div class="map-preview-list" id="previewList">
+              <div class="map-hint">
+                <div>
+                  <div class="map-hint-icon">ðŸ“</div>
+                  <p class="map-hint-text" data-i18n="map.select_hint">Ø§Ø®ØªØ± Ù†Ù‚Ø·Ø© Ø¹Ù„Ù‰ Ø§Ù„Ø®Ø±ÙŠØ·Ø© Ù„Ø¹Ø±Ø¶ Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <div class="logo-icon">Ø¥</div>
+            <div class="logo-text"><span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span></div>
+          </a>
+          <p class="footer-description" data-i18n="footer.description"></p>
+          <div class="footer-social">
+            <a href="#">X</a>
+            <a href="#">in</a>
+            <a href="#">IG</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.quick_links">Ø±ÙˆØ§Ø¨Ø· Ø³Ø±ÙŠØ¹Ø©</h4>
+          <div class="footer-links">
+            <a href="../index.html" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+            <a href="properties.html" data-i18n="nav.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</a>
+            <a href="lands.html" data-i18n="nav.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</a>
+            <a href="projects.html" data-i18n="nav.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.support">Ø§Ù„Ø¯Ø¹Ù…</h4>
+          <div class="footer-links">
+            <a href="contact.html" data-i18n="nav.contact">ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§</a>
+            <a href="faq.html" data-i18n="footer.faq">Ø§Ù„Ø£Ø³Ø¦Ù„Ø© Ø§Ù„Ø´Ø§Ø¦Ø¹Ø©</a>
+            <a href="terms.html" data-i18n="footer.terms">Ø§Ù„Ø´Ø±ÙˆØ· ÙˆØ§Ù„Ø£Ø­ÙƒØ§Ù…</a>
+            <a href="privacy.html" data-i18n="footer.privacy">Ø³ÙŠØ§Ø³Ø© Ø§Ù„Ø®ØµÙˆØµÙŠØ©</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.follow_us">ØªØ§Ø¨Ø¹Ù†Ø§</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-item"><svg viewBox="0 0 24 24" width="18" height="18" fill="#C8A96E"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg><span data-i18n="topbar.email">info@edrak.sa</span></div>
+            <div class="footer-contact-item"><svg viewBox="0 0 24 24" width="18" height="18" fill="#C8A96E"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span data-i18n="topbar.phone">Ù©Ù¦Ù¦Ù©Ù¢Ù Ù Ù Ù¡Ù¢Ù£Ù¤+</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ© - Ø¬Ù…ÙŠØ¹ Ø§Ù„Ø­Ù‚ÙˆÙ‚ Ù…Ø­ÙÙˆØ¸Ø© 2025</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="../assets/data/ar.js"></script>
+  <script src="../assets/data/en.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script src="../assets/js/helpers.js"></script>
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/language.js"></script>
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/favorites.js"></script>
+  <script src="../assets/js/compare.js"></script>
+  <script src="../assets/js/components/property-card.js"></script>
+  <script src="../assets/js/components/toast.js"></script>
+  <script src="../assets/js/components/modal.js"></script>
+  <script src="../assets/js/pages/map.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,36 @@
+/* ===== Home Page Specific Styles ===== */
+
+/* Hero enhancements for home */
+.hero {
+  min-height: 90vh;
+}
+
+.hero-title {
+  font-size: var(--font-size-6xl);
+  font-weight: var(--font-weight-black);
+  line-height: 1.08;
+}
+
+.hero-subtitle {
+  font-size: var(--font-size-lg);
+  max-width: 550px;
+}
+
+/* Stats Section - home specific */
+#statsGrid .stat-number {
+  font-size: 3.5rem;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 70vh;
+  }
+
+  .hero-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  #statsGrid .stat-number {
+    font-size: 2.5rem;
+  }
+}

@@ -1,0 +1,319 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="financing.title">Ø§Ù„ØªÙ…ÙˆÙŠÙ„ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠ - Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/forms.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  <link rel="stylesheet" href="../assets/css/pages/financing.css">
+</head>
+<body>
+
+  <!-- ===== Loading Overlay ===== -->
+  <div class="loading-page" id="loadingOverlay">
+    <div style="text-align:center">
+      <div class="loading-spinner"></div>
+      <p class="loading-text" data-i18n="common.loading">Ø¬Ø§Ø±Ù Ø§Ù„ØªØ­Ù…ÙŠÙ„...</p>
+    </div>
+  </div>
+
+  <!-- ===== Top Bar ===== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <div class="topbar-item">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#C8A96E"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <span data-i18n="topbar.city">Ø§Ø®ØªØ± Ø§Ù„Ù…Ø¯ÙŠÙ†Ø©</span>
+        </div>
+        <div class="topbar-item hide-mobile">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#C8A96E"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <span data-i18n="topbar.phone">Ù©Ù¦Ù¦Ù©Ù¢Ù Ù Ù Ù¡Ù¢Ù£Ù¤+</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-switcher" data-lang-switch="en">
+          <span class="lang-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+          <span class="lang-label" data-i18n-switch="topbar.lang.label">English</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">Ø¥</div>
+        <div class="logo-text">
+          <span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span>
+          <span class="logo-subtitle" data-i18n="app.tagline">Ø´Ø±ÙŠÙƒÙƒ Ø§Ù„Ù…ÙˆØ«ÙˆÙ‚</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="../index.html" class="nav-link" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+        <a href="properties.html" class="nav-link" data-i18n="nav.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</a>
+        <a href="lands.html" class="nav-link" data-i18n="nav.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</a>
+        <a href="projects.html" class="nav-link" data-i18n="nav.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</a>
+        <a href="map.html" class="nav-link" data-i18n="nav.map">Ø§Ù„Ø®Ø±ÙŠØ·Ø©</a>
+        <a href="partners.html" class="nav-link" data-i18n="nav.partners">Ø§Ù„Ø´Ø±ÙƒØ§Ø¡</a>
+        <a href="financing.html" class="nav-link active" data-i18n="nav.financing">Ø§Ù„ØªÙ…ÙˆÙŠÙ„</a>
+        <a href="ai-center.html" class="nav-link" data-i18n="nav.ai">Ø§Ù„Ø°ÙƒØ§Ø¡ Ø§Ù„Ø§ØµØ·Ù†Ø§Ø¹ÙŠ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm" onclick="location.href='login.html'" data-i18n="nav.login">ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„</button>
+        <button class="menu-toggle"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Page Header ===== -->
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="financing.title">Ø§Ù„ØªÙ…ÙˆÙŠÙ„ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠ</h1>
+      <p data-i18n="financing.subtitle">Ø­Ù„ÙˆÙ„ ØªÙ…ÙˆÙŠÙ„ÙŠØ© Ù…Ø¨ØªÙƒØ±Ø© ØªÙ†Ø§Ø³Ø¨ Ø§Ø­ØªÙŠØ§Ø¬Ø§ØªÙƒ</p>
+      <div class="breadcrumb">
+        <a href="../index.html" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+        <span class="breadcrumb-sep">â€º</span>
+        <span data-i18n="financing.title">Ø§Ù„ØªÙ…ÙˆÙŠÙ„ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠ</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Financing Content ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="financing-layout">
+
+        <!-- Financing Types -->
+        <div class="financing-grid">
+          <div class="financing-card">
+            <div class="financing-card-icon">ðŸ‘¤</div>
+            <h3 data-i18n="financing.individual">ØªÙ…ÙˆÙŠÙ„ Ø£ÙØ±Ø§Ø¯</h3>
+            <p data-i18n="financing.individual_desc">Ø­Ù„ÙˆÙ„ ØªÙ…ÙˆÙŠÙ„ÙŠØ© Ù…Ø®ØµØµØ© Ù„Ù„Ø£ÙØ±Ø§Ø¯ Ù„Ø´Ø±Ø§Ø¡ Ø£Ùˆ Ø¨Ù†Ø§Ø¡ Ù…Ù†Ø²Ù„ Ø£Ø­Ù„Ø§Ù…Ùƒ</p>
+            <button class="btn btn-primary" onclick="document.getElementById('applySection').scrollIntoView({behavior:'smooth'})" data-i18n="financing.apply">Ø·Ù„Ø¨ ØªÙ…ÙˆÙŠÙ„</button>
+          </div>
+          <div class="financing-card">
+            <div class="financing-card-icon">ðŸ¢</div>
+            <h3 data-i18n="financing.corporate">ØªÙ…ÙˆÙŠÙ„ Ø´Ø±ÙƒØ§Øª</h3>
+            <p data-i18n="financing.corporate_desc">Ø¨Ø±Ø§Ù…Ø¬ ØªÙ…ÙˆÙŠÙ„ÙŠØ© Ù…ØªÙƒØ§Ù…Ù„Ø© Ù„Ù„Ø´Ø±ÙƒØ§Øª ÙˆØ§Ù„Ù…Ø¤Ø³Ø³Ø§Øª Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</p>
+            <button class="btn btn-primary" onclick="document.getElementById('applySection').scrollIntoView({behavior:'smooth'})" data-i18n="financing.apply">Ø·Ù„Ø¨ ØªÙ…ÙˆÙŠÙ„</button>
+          </div>
+        </div>
+
+        <!-- Calculator -->
+        <div class="calculator-section" id="calculatorSection">
+          <div class="calculator-header">
+            <h2 data-i18n="financing.calculator">Ø­Ø§Ø³Ø¨Ø© Ø§Ù„ØªÙ…ÙˆÙŠÙ„</h2>
+            <p data-i18n="financing.calculator_desc">Ø§Ø­Ø³Ø¨ Ù‚Ø³Ø·Ùƒ Ø§Ù„Ø´Ù‡Ø±ÙŠ Ø¨Ø³Ù‡ÙˆÙ„Ø©</p>
+          </div>
+          <div class="calculator-body">
+            <div class="calculator-inputs">
+              <div class="calc-input-group">
+                <label data-i18n="financing.property_value">Ù‚ÙŠÙ…Ø© Ø§Ù„Ø¹Ù‚Ø§Ø±</label>
+                <div class="calc-input-row">
+                  <span class="calc-value" id="calcPropertyValue">1,000,000</span>
+                  <span class="calc-value" style="font-size:var(--font-size-sm);color:var(--color-text-muted)" data-i18n="common.currency">Ø±ÙŠØ§Ù„</span>
+                </div>
+                <input type="range" class="calc-slider" id="calcPropertySlider" min="100000" max="10000000" step="50000" value="1000000">
+                <div class="calc-range-labels">
+                  <span>100,000</span>
+                  <span>10,000,000</span>
+                </div>
+              </div>
+
+              <div class="calc-input-group">
+                <label data-i18n="financing.down_ratio">Ù†Ø³Ø¨Ø© Ø§Ù„Ø¯ÙØ¹Ø© Ø§Ù„Ø£ÙˆÙ„Ù‰</label>
+                <div class="calc-input-row">
+                  <span class="calc-value" id="calcDownPercent">20</span>
+                  <span class="calc-value" style="font-size:var(--font-size-sm);color:var(--color-text-muted)">%</span>
+                </div>
+                <input type="range" class="calc-slider" id="calcDownSlider" min="5" max="50" step="1" value="20">
+                <div class="calc-range-labels">
+                  <span>5%</span>
+                  <span>50%</span>
+                </div>
+              </div>
+
+              <div class="calc-input-group">
+                <label data-i18n="financing.years">Ø¹Ø¯Ø¯ Ø§Ù„Ø³Ù†ÙˆØ§Øª</label>
+                <div class="calc-input-row">
+                  <span class="calc-value" id="calcYears">25</span>
+                  <span class="calc-value" style="font-size:var(--font-size-sm);color:var(--color-text-muted)" data-i18n="stats.years">Ø³Ù†Ø©</span>
+                </div>
+                <input type="range" class="calc-slider" id="calcYearsSlider" min="5" max="35" step="1" value="25">
+                <div class="calc-range-labels">
+                  <span>5</span>
+                  <span>35</span>
+                </div>
+              </div>
+
+              <div class="calc-input-group">
+                <label data-i18n="financing.rate_value">Ù†Ø³Ø¨Ø© Ø§Ù„Ø±Ø¨Ø­</label>
+                <div class="calc-input-row">
+                  <span class="calc-value" id="calcRate">4.5</span>
+                  <span class="calc-value" style="font-size:var(--font-size-sm);color:var(--color-text-muted)">%</span>
+                </div>
+                <input type="range" class="calc-slider" id="calcRateSlider" min="1" max="10" step="0.1" value="4.5">
+                <div class="calc-range-labels">
+                  <span>1%</span>
+                  <span>10%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="calculator-results">
+              <div class="calc-result-label" data-i18n="financing.monthly">Ø§Ù„Ù‚Ø³Ø· Ø§Ù„Ø´Ù‡Ø±ÙŠ</div>
+              <div class="calc-result-amount" id="calcMonthlyResult">0</div>
+
+              <div class="calc-result-detail">
+                <span data-i18n="financing.amount">Ù…Ø¨Ù„Øº Ø§Ù„ØªÙ…ÙˆÙŠÙ„</span>
+                <span id="calcFinancingAmount">0</span>
+              </div>
+              <div class="calc-result-detail">
+                <span data-i18n="financing.down_payment">Ø§Ù„Ø¯ÙØ¹Ø© Ø§Ù„Ø£ÙˆÙ„Ù‰</span>
+                <span id="calcDownPayment">0</span>
+              </div>
+              <div class="calc-result-detail">
+                <span data-i18n="financing.total">Ø¥Ø¬Ù…Ø§Ù„ÙŠ Ø§Ù„ØªÙ…ÙˆÙŠÙ„</span>
+                <span id="calcTotalPayment">0</span>
+              </div>
+
+              <div class="calc-disclaimer" data-i18n="financing.calculator_info">Ù‡Ø°Ø§ Ø§Ù„Ø­Ø³Ø§Ø¨ ØªÙ‚Ø±ÙŠØ¨ÙŠ ÙˆÙ‚Ø¯ ÙŠØ®ØªÙ„Ù Ø¨Ù†Ø§Ø¡Ù‹ Ø¹Ù„Ù‰ Ø§Ù„Ø´Ø±ÙˆØ· Ø§Ù„ÙØ¹Ù„ÙŠØ©</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Apply & Track -->
+        <div class="financing-form-section" id="applySection">
+          <div class="financing-form-card">
+            <h3 class="form-card-title" data-i18n="financing.form_title">Ù†Ù…ÙˆØ°Ø¬ Ø·Ù„Ø¨ ØªÙ…ÙˆÙŠÙ„</h3>
+            <form onsubmit="submitFinancingForm(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" data-i18n="financing.form_name">Ø§Ù„Ø§Ø³Ù… Ø§Ù„ÙƒØ§Ù…Ù„</label>
+                  <input class="form-control" id="finFormName" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" data-i18n="financing.form_email">Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø§Ù„Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ</label>
+                  <input class="form-control" type="email" id="finFormEmail" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" data-i18n="financing.form_phone">Ø±Ù‚Ù… Ø§Ù„Ø¬ÙˆØ§Ù„</label>
+                  <input class="form-control" type="tel" id="finFormPhone" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" data-i18n="financing.form_income">Ø§Ù„Ø¯Ø®Ù„ Ø§Ù„Ø´Ù‡Ø±ÙŠ</label>
+                  <input class="form-control" type="number" id="finFormIncome" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" data-i18n="financing.property_value">Ù‚ÙŠÙ…Ø© Ø§Ù„Ø¹Ù‚Ø§Ø±</label>
+                  <input class="form-control" type="number" id="finFormPropertyValue" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" data-i18n="financing.down_payment">Ø§Ù„Ø¯ÙØ¹Ø© Ø§Ù„Ø£ÙˆÙ„Ù‰</label>
+                  <input class="form-control" type="number" id="finFormDownPayment" required>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block btn-lg" data-i18n="financing.form_submit">ØªÙ‚Ø¯ÙŠÙ… Ø§Ù„Ø·Ù„Ø¨</button>
+            </form>
+          </div>
+
+          <div class="track-card">
+            <h3 class="form-card-title" data-i18n="financing.track_app">ØªØªØ¨Ø¹ Ø·Ù„Ø¨ Ø§Ù„ØªÙ…ÙˆÙŠÙ„</h3>
+            <p style="font-size:var(--font-size-sm);color:var(--color-text-muted);margin-bottom:var(--spacing-lg)" data-i18n="financing.track_id">Ø£Ø¯Ø®Ù„ Ø±Ù‚Ù… Ø§Ù„Ø·Ù„Ø¨ Ù„ØªØªØ¨Ø¹ Ø­Ø§Ù„ØªÙ‡</p>
+            <div class="track-input-group">
+              <input class="form-control" id="trackInput" placeholder="FIN-001" data-i18n="financing.track_placeholder" data-i18n-type="placeholder">
+              <button class="btn btn-primary" onclick="trackApplication()" data-i18n="financing.track_btn">ØªØªØ¨Ø¹</button>
+            </div>
+            <div class="track-status" id="trackStatus">
+              <div class="track-status-icon" id="trackIcon">â³</div>
+              <div class="track-status-text" id="trackStatusText" data-i18n="financing.track_pending">Ù‚ÙŠØ¯ Ø§Ù„Ù…Ø±Ø§Ø¬Ø¹Ø©</div>
+              <div class="track-status-desc" id="trackStatusDesc" data-i18n="financing.track_pending_desc">Ø³ÙŠØªÙ… Ø§Ù„ØªÙˆØ§ØµÙ„ Ù…Ø¹Ùƒ Ù‚Ø±ÙŠØ¨Ø§Ù‹</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <div class="logo-icon">Ø¥</div>
+            <div class="logo-text"><span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span></div>
+          </a>
+          <p class="footer-description" data-i18n="footer.description"></p>
+          <div class="footer-social">
+            <a href="#">X</a>
+            <a href="#">in</a>
+            <a href="#">IG</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.quick_links">Ø±ÙˆØ§Ø¨Ø· Ø³Ø±ÙŠØ¹Ø©</h4>
+          <div class="footer-links">
+            <a href="../index.html" data-i18n="nav.home">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+            <a href="properties.html" data-i18n="nav.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</a>
+            <a href="lands.html" data-i18n="nav.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</a>
+            <a href="projects.html" data-i18n="nav.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.support">Ø§Ù„Ø¯Ø¹Ù…</h4>
+          <div class="footer-links">
+            <a href="contact.html" data-i18n="nav.contact">ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§</a>
+            <a href="faq.html" data-i18n="footer.faq">Ø§Ù„Ø£Ø³Ø¦Ù„Ø© Ø§Ù„Ø´Ø§Ø¦Ø¹Ø©</a>
+            <a href="terms.html" data-i18n="footer.terms">Ø§Ù„Ø´Ø±ÙˆØ· ÙˆØ§Ù„Ø£Ø­ÙƒØ§Ù…</a>
+            <a href="privacy.html" data-i18n="footer.privacy">Ø³ÙŠØ§Ø³Ø© Ø§Ù„Ø®ØµÙˆØµÙŠØ©</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.follow_us">ØªØ§Ø¨Ø¹Ù†Ø§</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-item"><svg viewBox="0 0 24 24" width="18" height="18" fill="#C8A96E"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg><span data-i18n="topbar.email">info@edrak.sa</span></div>
+            <div class="footer-contact-item"><svg viewBox="0 0 24 24" width="18" height="18" fill="#C8A96E"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span data-i18n="topbar.phone">Ù©Ù¦Ù¦Ù©Ù¢Ù Ù Ù Ù¡Ù¢Ù£Ù¤+</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ© - Ø¬Ù…ÙŠØ¹ Ø§Ù„Ø­Ù‚ÙˆÙ‚ Ù…Ø­ÙÙˆØ¸Ø© 2025</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="../assets/data/ar.js"></script>
+  <script src="../assets/data/en.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script src="../assets/js/helpers.js"></script>
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/language.js"></script>
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/favorites.js"></script>
+  <script src="../assets/js/compare.js"></script>
+  <script src="../assets/js/components/toast.js"></script>
+  <script src="../assets/js/components/modal.js"></script>
+  <script src="../assets/js/pages/financing.js"></script>
+</body>
+</html>
+
+

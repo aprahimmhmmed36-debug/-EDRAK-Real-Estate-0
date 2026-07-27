@@ -1,0 +1,248 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="dashboard.title">Ù„ÙˆØ­Ø© Ø§Ù„ØªØ­ÙƒÙ… - Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/forms.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  <link rel="stylesheet" href="../assets/css/pages/dashboard.css">
+</head>
+<body class="dashboard-page">
+
+  <div class="dashboard-layout">
+
+    <!-- ===== Sidebar Overlay ===== -->
+    <div class="dashboard-sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ===== Sidebar ===== -->
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="dashboard-sidebar-header">
+        <a href="../index.html" class="logo" style="flex:1">
+          <div class="logo-icon">Ø¥</div>
+          <div class="logo-text">
+            <span class="logo-title" data-i18n="app.name">Ø¥Ø¯Ø±Ø§Ùƒ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©</span>
+          </div>
+        </a>
+        <button class="sidebar-close" id="sidebarClose">&times;</button>
+      </div>
+
+      <nav class="dashboard-nav">
+        <button class="dashboard-nav-item active" data-section="overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span data-i18n="dashboard.overview">Ù†Ø¸Ø±Ø© Ø¹Ø§Ù…Ø©</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="properties">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span data-i18n="dashboard.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="lands">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+          <span data-i18n="dashboard.lands">Ø§Ù„Ø£Ø±Ø§Ø¶ÙŠ</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="projects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5"/></svg>
+          <span data-i18n="dashboard.projects">Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="users">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span data-i18n="dashboard.users">Ø§Ù„Ù…Ø³ØªØ®Ø¯Ù…ÙŠÙ†</span>
+          <span class="badge">3</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="companies">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          <span data-i18n="dashboard.companies">Ø§Ù„Ø´Ø±ÙƒØ§Øª</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="partners">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span data-i18n="dashboard.partners">Ø§Ù„Ø´Ø±ÙƒØ§Ø¡</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="messages">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span data-i18n="dashboard.messages">Ø§Ù„Ø±Ø³Ø§Ø¦Ù„</span>
+          <span class="badge">5</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="requests">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          <span data-i18n="dashboard.requests">Ø§Ù„Ø·Ù„Ø¨Ø§Øª</span>
+          <span class="badge">12</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="reports">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span data-i18n="dashboard.reports">Ø§Ù„ØªÙ‚Ø§Ø±ÙŠØ±</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span data-i18n="dashboard.settings">Ø§Ù„Ø¥Ø¹Ø¯Ø§Ø¯Ø§Øª</span>
+        </button>
+        <button class="dashboard-nav-item" data-section="roles">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span data-i18n="dashboard.roles">Ø§Ù„Ø£Ø¯ÙˆØ§Ø± ÙˆØ§Ù„ØµÙ„Ø§Ø­ÙŠØ§Øª</span>
+        </button>
+      </nav>
+
+      <div class="dashboard-sidebar-footer">
+        <button class="dashboard-nav-item" data-section="profile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span data-i18n="dashboard.profile">Ø§Ù„Ù…Ù„Ù Ø§Ù„Ø´Ø®ØµÙŠ</span>
+        </button>
+        <button class="dashboard-nav-item" id="logoutBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          <span data-i18n="dashboard.logout">ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø®Ø±ÙˆØ¬</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- ===== Main Content ===== -->
+    <main class="dashboard-main">
+
+      <!-- Dashboard Top Bar -->
+      <div class="dashboard-topbar">
+        <div class="dashboard-topbar-left">
+          <button class="sidebar-toggle" id="sidebarToggle">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+          </button>
+          <h2 data-i18n="dashboard.title">Ù„ÙˆØ­Ø© Ø§Ù„ØªØ­ÙƒÙ…</h2>
+        </div>
+        <div class="dashboard-topbar-right">
+          <div class="lang-switcher" data-lang-switch="en">
+            <span class="lang-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <span class="lang-label" data-i18n-switch="topbar.lang.label">English</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard Content -->
+      <div class="dashboard-content" id="dashboardContent">
+
+        <!-- Welcome -->
+        <div class="dashboard-welcome">
+          <h1 data-i18n="dash.welcome">Ù…Ø±Ø­Ø¨Ø§Ù‹ Ø¨Ùƒ ÙÙŠ Ù„ÙˆØ­Ø© Ø§Ù„ØªØ­ÙƒÙ…</h1>
+          <p data-i18n="dash.welcome_msg">Ù‡Ø°Ù‡ Ù†Ø¸Ø±Ø© Ø¹Ø§Ù…Ø© Ø¹Ù„Ù‰ Ù†Ø´Ø§Ø·Ùƒ ÙˆØ¥Ø­ØµØ§Ø¦ÙŠØ§ØªÙƒ</p>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="dashboard-stats" id="statsCards">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Grid -->
+        <div class="dashboard-grid">
+
+          <!-- Recent Activity Table -->
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3 data-i18n="dash.recent_properties">Ø¢Ø®Ø± Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª Ø§Ù„Ù…Ø¶Ø§ÙØ©</h3>
+              <a href="properties.html" class="btn btn-sm btn-ghost" data-i18n="dashboard.view_all">Ø¹Ø±Ø¶ Ø§Ù„ÙƒÙ„</a>
+            </div>
+            <div class="dashboard-card-body">
+              <table class="dashboard-table" id="recentPropertiesTable">
+                <thead>
+                  <tr>
+                    <th data-i18n="property.title">Ø§Ù„Ø¹Ù‚Ø§Ø±</th>
+                    <th data-i18n="properties.status">Ø§Ù„Ø­Ø§Ù„Ø©</th>
+                    <th data-i18n="properties.price">Ø§Ù„Ø³Ø¹Ø±</th>
+                    <th data-i18n="common.date">Ø§Ù„ØªØ§Ø±ÙŠØ®</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <!-- Rendered by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Quick Actions -->
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3 data-i18n="common.actions">Ø¥Ø¬Ø±Ø§Ø¡Ø§Øª Ø³Ø±ÙŠØ¹Ø©</h3>
+            </div>
+            <div class="dashboard-card-body">
+              <div class="quick-actions">
+                <a href="upload.html" class="quick-action-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  <span data-i18n="nav.upload">Ø±ÙØ¹ Ø¹Ù‚Ø§Ø±</span>
+                </a>
+                <a href="properties.html" class="quick-action-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                  <span data-i18n="dashboard.properties">Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª</span>
+                </a>
+                <a href="reports.html" class="quick-action-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  <span data-i18n="dashboard.reports">Ø§Ù„ØªÙ‚Ø§Ø±ÙŠØ±</span>
+                </a>
+                <a href="settings.html" class="quick-action-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                  <span data-i18n="dashboard.settings">Ø§Ù„Ø¥Ø¹Ø¯Ø§Ø¯Ø§Øª</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chart Placeholder -->
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3 data-i18n="dash.chart_title">Ø¥Ø­ØµØ§Ø¦ÙŠØ§Øª Ø´Ù‡Ø±ÙŠØ©</h3>
+            </div>
+            <div class="dashboard-card-body">
+              <div class="chart-placeholder" data-i18n="common.no_data">
+                <span>Ù„Ø§ ØªÙˆØ¬Ø¯ Ø¨ÙŠØ§Ù†Ø§Øª</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Requests -->
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3 data-i18n="dash.recent_requests">Ø¢Ø®Ø± Ø§Ù„Ø·Ù„Ø¨Ø§Øª</h3>
+              <a href="requests.html" class="btn btn-sm btn-ghost" data-i18n="dashboard.view_all">Ø¹Ø±Ø¶ Ø§Ù„ÙƒÙ„</a>
+            </div>
+            <div class="dashboard-card-body">
+              <table class="dashboard-table" id="recentRequestsTable">
+                <thead>
+                  <tr>
+                    <th data-i18n="contact.form_name">Ø§Ù„Ø§Ø³Ù…</th>
+                    <th data-i18n="dashboard.type">Ø§Ù„Ù†ÙˆØ¹</th>
+                    <th data-i18n="properties.status">Ø§Ù„Ø­Ø§Ù„Ø©</th>
+                    <th data-i18n="common.date">Ø§Ù„ØªØ§Ø±ÙŠØ®</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <!-- Rendered by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="../assets/data/ar.js"></script>
+  <script src="../assets/data/en.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script src="../assets/js/helpers.js"></script>
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/language.js"></script>
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/favorites.js"></script>
+  <script src="../assets/js/compare.js"></script>
+  <script src="../assets/js/components/toast.js"></script>
+  <script src="../assets/js/components/modal.js"></script>
+  <script src="../assets/js/pages/dashboard.js"></script>
+</body>
+</html>
+
+

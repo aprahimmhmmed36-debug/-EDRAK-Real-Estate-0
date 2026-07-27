@@ -1,0 +1,114 @@
+/* ===== RTL Specific Overrides ===== */
+[dir="rtl"] .nav-link::after {
+  left: auto;
+  right: 50%;
+  transform: translateX(50%) scaleX(0);
+}
+
+[dir="rtl"] .nav-link:hover::after,
+[dir="rtl"] .nav-link.active::after {
+  transform: translateX(50%) scaleX(1);
+}
+
+[dir="rtl"] .card-actions {
+  right: auto;
+  left: var(--spacing-md);
+}
+
+[dir="rtl"] .card-badge {
+  left: auto;
+  right: var(--spacing-md);
+}
+
+[dir="rtl"] .btn-icon .badge {
+  right: auto;
+  left: 2px;
+}
+
+[dir="rtl"] .footer-links a:hover {
+  padding-left: 0;
+  padding-right: 4px;
+}
+
+[dir="rtl"] .toast {
+  border-left: none;
+  border-right: 4px solid var(--color-primary);
+}
+
+[dir="rtl"] .search-field .form-control {
+  background-position: right 12px center;
+  padding-left: 1rem;
+  padding-right: 36px;
+}
+
+[dir="rtl"] select.form-control {
+  background-position: right 12px center;
+  padding-left: 1rem;
+  padding-right: 36px;
+}
+
+[dir="rtl"] .input-icon .form-control {
+  padding-left: 1rem;
+  padding-right: 2.5rem;
+}
+
+[dir="rtl"] .input-icon .icon {
+  left: auto;
+  right: 0.75rem;
+}
+
+[dir="rtl"] .input-group .form-control:first-child {
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+[dir="rtl"] .input-group .form-control:last-child {
+  border-radius: var(--radius-md) 0 0 var(--radius-md);
+}
+
+[dir="rtl"] .sidebar-section .form-check {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+[dir="rtl"] .search-box-tabs {
+  flex-direction: row;
+}
+
+[dir="rtl"] .hero-title,
+[dir="rtl"] .hero-subtitle {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+/* Fix icon margins in RTL */
+[dir="rtl"] .card-feature svg,
+[dir="rtl"] .topbar-item svg,
+[dir="rtl"] .card-location svg {
+  margin-left: 4px;
+  margin-right: 0;
+}
+
+[dir="rtl"] .footer-contact-item svg {
+  margin-left: var(--spacing-sm);
+  margin-right: 0;
+}
+
+/* RTL breadcrumb */
+[dir="rtl"] .breadcrumb-sep {
+  transform: scaleX(-1);
+}
+
+/* RTL pagination */
+[dir="rtl"] .page-btn:first-child svg,
+[dir="rtl"] .page-btn:last-child svg {
+  transform: scaleX(-1);
+}
+
+/* RTL animations offset */
+[dir="rtl"] [data-animate="fadeInLeft"] {
+  animation-name: fadeInRight;
+}
+
+[dir="rtl"] [data-animate="fadeInRight"] {
+  animation-name: fadeInLeft;
+}
